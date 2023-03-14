@@ -65,6 +65,9 @@ Below you can find how the channels (`protocolchannel` and `protocol2channel`) s
     - a large negative number, eg -123456789
     - [more information](https://www.linkedin.com/pulse/telegram-bots-beginners-marco-frau)
     - ⚠️  telegram channels will always return unknown users. telegram groups will show usernames if possible
+  - `channel/topicid`
+    - channel is the same as above and topic id is the telegram topic id
+    - eg -123456789/16
 - twitch
   - see irc
 - vk
