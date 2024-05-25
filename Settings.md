@@ -37,6 +37,7 @@
     - [UseDiscriminator](#usediscriminator)
     - [WebhookURL](#webhookurl)
     - [AutoWebhooks](#autowebhooks)
+    - [MessageSplitMaxCount](#messagesplitmaxcount)
     - [EditDisable](#editdisable-1)
     - [EditSuffix](#editsuffix-1)
     - [UseLocalAvatar](#uselocalavatar-1)
@@ -509,6 +510,19 @@ Format: boolean \
 Example:
 
 `AutoWebhooks=true`
+
+## MessageSplitMaxCount
+Instead of clipping messages at 1950 bytes, try to split it into this many messages (and only clip the message if it still does not fit).
+0 is treated like 1.
+
+Be careful with large numbers, as this might cause flooding.
+
+Setting: OPTIONAL \
+Default: 1 \
+Format: int \
+Example:
+
+`MessageSplitMaxCount=3`
 
 ## EditDisable
 
