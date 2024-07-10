@@ -868,6 +868,34 @@ Example:
 
 `UseUserName=true`
 
+## keepquotedreply
+Keeps the raw (Matrix-styled) text that is being replied-to.
+
+Setting: OPTIONAL (unclear if reloadable) \
+Format: boolean \
+Example:
+
+`keepquotedreply=true`
+
+Example of default behavior:
+
+```
+randomjhacker@matrix:
+
+[reply]: 
+You can see that I'm replying to something, but you can't see *what* I'm replying to.
+```
+
+Example with `keepquotedreply=true`:
+
+```
+randomjhacker@matrix:
+
+[reply]: > <@mycopybot:matrix.org> Bob@telegram: Hello from Telegram!
+
+Greetings from the Matrix!
+```
+
 # Mattermost
 
 Basic config on https://github.com/42wim/matterbridge/wiki/Section-Mattermost-(basic)
