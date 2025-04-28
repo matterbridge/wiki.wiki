@@ -1281,7 +1281,7 @@ Supported formats are:
 Setting: OPTIONAL, RELOADABLE \
 Format: string \
 Default: "" \
-Example: Send as MarkdownV2
+Example: Send as MarkdownV2 (only useful if you know that the source always produces valid Markdown)
 
 `MessageFormat="MarkdownV2"`
 
